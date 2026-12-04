@@ -1,0 +1,163 @@
+﻿<!DOCTYPE html>
+
+<html lang="en"> <head>     <meta charset="UTF-8">     <meta name="viewport" content="width=device-width, initial-scale=1.0">     <title>Make an Enquiry | Rohingya Language Agency</title>     <link rel="stylesheet" href="styles.css"> </head>
+
+<body>
+
+<header class="header">
+<a href="index.html" class="brand">
+    <img src="logo.png" alt="Rohingya Language Agency logo">
+    <span>Rohingya Language Agency</span>
+</a>
+
+<nav class="navigation">
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="organisations.html">Organisations</a>
+    <a href="individuals.html">Individuals</a>
+    <a href="about.html">About Us</a>
+</nav>
+
+<a href="enquiry.html" class="header-button">Make an enquiry</a>
+
+</header>
+
+<main>
+<section class="page-hero">
+
+    <span class="eyebrow">GET IN TOUCH</span>
+
+    <h1>How can we help?</h1>
+
+    <p>
+        Select the type of enquiry below and tell us a little
+        about the language support you require.
+    </p>
+
+</section>
+
+
+<section class="section">
+
+    <div class="content-container">
+
+        <div class="enquiry-options">
+
+            <button class="enquiry-option" id="organisationButton" type="button">
+                Organisation Enquiry
+            </button>
+
+            <button class="enquiry-option" id="individualButton" type="button">
+                Individual Enquiry
+            </button>
+
+        </div>
+
+
+        <!-- Organisation form -->
+
+        <form class="enquiry-form" id="organisationForm">
+
+            <h2>Organisation enquiry</h2>
+
+            <p>Please provide your organisation and contact details.</p>
+
+            <label for="organisationName">Organisation name</label>
+            <input type="text" id="organisationName" name="organisationName" required>
+
+            <label for="contactName">Contact person's name</label>
+            <input type="text" id="contactName" name="contactName" required>
+
+            <label for="organisationEmail">Email address</label>
+            <input type="email" id="organisationEmail" name="email" required>
+
+            <label for="organisationPhone">Phone number</label>
+            <input type="tel" id="organisationPhone" name="phone">
+
+            <label for="organisationService">Service required</label>
+            <select id="organisationService" name="service" required>
+                <option value="">Select a service</option>
+                <option>Phone interpreting</option>
+                <option>Video interpreting</option>
+                <option>In-person interpreting</option>
+                <option>Document translation</option>
+                <option>Other</option>
+            </select>
+
+            <label for="organisationMessage">Tell us about your requirements</label>
+            <textarea id="organisationMessage" name="message" rows="5" required></textarea>
+
+            <button type="submit" class="button button-primary">
+                Submit enquiry
+            </button>
+
+        </form>
+
+
+        <!-- Individual form -->
+
+        <form class="enquiry-form" id="individualForm">
+
+            <h2>Individual enquiry</h2>
+
+            <p>Please tell us how we may be able to assist you.</p>
+
+            <label for="individualName">Your name</label>
+            <input type="text" id="individualName" name="name" required>
+
+            <label for="individualEmail">Email address</label>
+            <input type="email" id="individualEmail" name="email" required>
+
+            <label for="individualPhone">Phone number</label>
+            <input type="tel" id="individualPhone" name="phone">
+
+            <label for="individualService">What assistance do you need?</label>
+            <select id="individualService" name="service" required>
+                <option value="">Select an option</option>
+                <option>Phone interpreting</option>
+                <option>Video interpreting</option>
+                <option>In-person interpreting</option>
+                <option>Document translation</option>
+                <option>Other</option>
+            </select>
+
+            <label for="individualMessage">Tell us a little about your request</label>
+            <textarea id="individualMessage" name="message" rows="5" required></textarea>
+
+            <button type="submit" class="button button-primary">
+                Submit enquiry
+            </button>
+
+        </form>
+
+        <p id="formMessage"></p>
+
+    </div>
+
+</section>
+
+</main>
+
+<footer class="footer">
+<div class="footer-brand">
+
+    <img src="logo.png" alt="Rohingya Language Agency logo">
+
+    <div>
+        <strong>Rohingya Language Agency</strong>
+        <p>Connecting people through language and understanding.</p>
+    </div>
+
+</div>
+
+<div class="footer-bottom">
+    <span>&copy; 2026 Rohingya Language Agency</span>
+    <a href="index.html">Home</a>
+</div>
+
+</footer>
+
+<script src="app.js"></script>
+
+</body>
+</html>
